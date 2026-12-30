@@ -7,11 +7,12 @@ public class Player : MonoBehaviour
     public Vector2 MoveInput;
     public float Speed = 10f;
     public float xRange = 30f;
-
+    public GameObject projectilePrefab;
+    public InputAction fireAction;
     void Start()
     {
         MoveAction.Enable();
-
+        fireAction.Enable();
     }
 
     // Update is called once per frame
@@ -28,7 +29,11 @@ public class Player : MonoBehaviour
         }
 
         MoveInput = MoveAction.ReadValue<Vector2>();
-        transform.Translate(Vector3.right * MoveInput.x * Time.deltaTime * Speed);
+        transform.Translate(Vector2.right * MoveInput.x * Time.deltaTime * Speed);
 
+        if (fireAction.triggered)
+        {
+            Instantiate(projectilePrefab, transform.position, projectilePrefab.transform.rotation);
+        }
     }
 }
