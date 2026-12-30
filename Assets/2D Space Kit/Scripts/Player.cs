@@ -6,7 +6,8 @@ public class Player : MonoBehaviour
     public InputAction MoveAction;
     public Vector2 MoveInput;
     public float Speed = 10f;
-    public float xRange = 30f;
+    public float leftRange = 30f;
+    public float rightRange = 30f;
     public GameObject projectilePrefab;
     public InputAction fireAction;
     void Start()
@@ -18,14 +19,14 @@ public class Player : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (transform.position.x < -xRange)
+        if (transform.position.x < -leftRange)
         {
-            transform.position = new Vector3(-xRange, transform.position.y, transform.position.z);
+            transform.position = new Vector3(-leftRange, transform.position.y, transform.position.z);
         }
 
-        if (transform.position.x > xRange)
+        if (transform.position.x > rightRange)
         {
-            transform.position = new Vector3(xRange, transform.position.y, transform.position.z);
+            transform.position = new Vector3(rightRange, transform.position.y, transform.position.z);
         }
 
         MoveInput = MoveAction.ReadValue<Vector2>();
