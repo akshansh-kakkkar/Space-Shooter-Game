@@ -81,7 +81,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -10
   m_MaskInteraction: 0
   m_Sprite: {fileID: -841058138, guid: 36c01ddf61e8e49f390582eeaec953a4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -119,5 +119,3 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 39ecebfb3b7ea49a98c6eff7db2017ef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OutOfBounds
-  topBound: 12
-  lowerBound: -12

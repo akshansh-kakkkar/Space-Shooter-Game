@@ -57,6 +57,7 @@
     <Compile Include="Assets/2D Space Kit/Scripts/OutOfBounds.cs" />
     <Compile Include="Assets/2D Space Kit/Scripts/MoveForward.cs" />
     <Compile Include="Assets/TutorialInfo/Readme.cs" />
+    <Compile Include="Assets/2D Space Kit/Scripts/SpawnManager.cs" />
     <Compile Include="Assets/2D Space Kit/Scripts/MoveEnemy.cs" />
   </ItemGroup>
   <ItemGroup>

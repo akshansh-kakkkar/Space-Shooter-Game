@@ -16,7 +16,6 @@ public class Player : MonoBehaviour
         fireAction.Enable();
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (transform.position.x < -leftRange)
