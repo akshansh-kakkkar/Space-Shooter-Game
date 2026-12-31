@@ -2,12 +2,9 @@ using UnityEngine;
 
 public class OutOfBounds : MonoBehaviour
 {
-    private float topBound = 12;
+    private float topBound = 30;
     private float lowerBound = -40;
-    void Start()
-    {
-        
-    }
+
     void Update()
     {
      if(transform.position.y > topBound)
