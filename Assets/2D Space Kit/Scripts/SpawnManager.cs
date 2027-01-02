@@ -6,7 +6,7 @@ public class SpawnManager : MonoBehaviour
     public GameObject[] spaceShipPrefabs;
     public InputAction spawnAction;
     private  float spawnRange = 40; 
-    private float spawnPosY = 40;
+    private float spawnPosY = 12;
     public float startDelay = 2;
     public float spawnInterval = 1.5f;
 
@@ -23,7 +23,7 @@ public class SpawnManager : MonoBehaviour
 
     void SpawnRandomEnemy()
     {
-        Vector3 spawnPos = new Vector3(Random.Range(-spawnRange, spawnRange), 25, spawnPosY);
+        Vector3 spawnPos = new Vector3(Random.Range(-spawnRange, spawnRange), spawnPosY, 0);
         int SpaceShipIndex = Random.Range(0,spaceShipPrefabs.Length);
         Instantiate(spaceShipPrefabs[SpaceShipIndex], spawnPos, spaceShipPrefabs[SpaceShipIndex].transform.rotation);
 

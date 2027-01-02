@@ -16,7 +16,10 @@ public class DetectCollision : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D other)
     {
         
+        if(other.CompareTag("bullet"))
+        {
         Destroy(other.gameObject);
         Destroy(gameObject);
+    }
     }
 }

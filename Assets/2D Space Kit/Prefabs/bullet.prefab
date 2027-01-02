@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: 2478559366322996553}
   m_Layer: 0
   m_Name: bullet
-  m_TagString: Untagged
+  m_TagString: bullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -31,8 +31,8 @@ Transform:
   m_GameObject: {fileID: 9163126302185207705}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: -0.046234608, y: -7.915689, z: 10}
-  m_LocalScale: {x: 10, y: 10, z: 1.6}
+  m_LocalPosition: {x: -0.046234608, y: -7.915689, z: 0}
+  m_LocalScale: {x: 10, y: 10, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -156,7 +156,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.036918998, y: -0.0090987645}
+  m_Offset: {x: 0.009353343, y: -0.0011191815}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -166,7 +166,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.27383804, y: 0.19040829}
+  m_Size: {x: 0.2187067, y: 0.17444912}
   m_EdgeRadius: 0
 --- !u!50 &771261247247385611
 Rigidbody2D:
