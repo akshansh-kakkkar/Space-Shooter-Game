@@ -5,7 +5,7 @@ public class SpawnManager : MonoBehaviour
 {
     public GameObject[] spaceShipPrefabs;
     public InputAction spawnAction;
-    private  float spawnRange = 40; 
+    private  float spawnRange = 25; 
     private float spawnPosY = 12;
     public float startDelay = 2;
     public float spawnInterval = 1.5f;

@@ -14,7 +14,6 @@ GameObject:
   - component: {fileID: 5010607812841141445}
   - component: {fileID: 192376665693276966}
   - component: {fileID: 771261247247385611}
-  - component: {fileID: 2478559366322996553}
   m_Layer: 0
   m_Name: bullet
   m_TagString: bullet
@@ -109,7 +108,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 83e287d577c6d4ef9b49ccc7b186e770, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveForward
-  speed: 10
+  speed: 60
 --- !u!114 &5010607812841141445
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -195,15 +194,3 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
---- !u!114 &2478559366322996553
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9163126302185207705}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5938dd00f7c8f4d58a12036ba0116ee8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DetectCollision

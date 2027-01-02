@@ -683,7 +683,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0.6, y: -22.5, z: 1}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -751,9 +751,9 @@ MonoBehaviour:
     m_Flags: 0
     m_Priority: 0
   MoveInput: {x: 0, y: 0}
-  Speed: 10
-  leftRange: 11.5
-  rightRange: 13.5
+  Speed: 20
+  leftRange: 25
+  rightRange: 28
   projectilePrefab: {fileID: 9163126302185207705, guid: 73048f6da4bba4f72b6a1b585f87f166, type: 3}
   fireAction:
     m_Name: Fire
@@ -838,22 +838,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: -379187213891354192, guid: 90d83305dabf3497daea874432d9e23c, type: 3}
-      propertyPath: m_Size.x
-      value: 1.5544648
-      objectReference: {fileID: 0}
-    - target: {fileID: -379187213891354192, guid: 90d83305dabf3497daea874432d9e23c, type: 3}
-      propertyPath: m_Size.y
-      value: 0.97727454
-      objectReference: {fileID: 0}
-    - target: {fileID: -379187213891354192, guid: 90d83305dabf3497daea874432d9e23c, type: 3}
-      propertyPath: m_Offset.x
-      value: 0.013715744
-      objectReference: {fileID: 0}
-    - target: {fileID: -379187213891354192, guid: 90d83305dabf3497daea874432d9e23c, type: 3}
-      propertyPath: m_Offset.y
-      value: 0.23222828
-      objectReference: {fileID: 0}
     - target: {fileID: 4490876142164117765, guid: 90d83305dabf3497daea874432d9e23c, type: 3}
       propertyPath: m_LocalPosition.x
       value: -132
